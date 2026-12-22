@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1c3a30">
+<title>Subir al álbum</title><link rel="icon" href="iconos/192.png"><link rel="stylesheet" href="subir.css">
+</head><body>
+<header><h1>Subir al álbum</h1><a href="./">Ver álbum</a></header>
+<main>
+  <p id="msg" role="alert" hidden></p>
+  <section id="login" hidden>
+    <h2>Conecta este móvil</h2>
+    <p>Solo la primera vez. Necesitas una clave de GitHub que únicamente puede cambiar este álbum.</p>
+    <ol>
+      <li><a id="make" target="_blank" rel="noopener">Crea la clave en GitHub</a> con la cuenta <b id="owner"></b>.</li>
+      <li>En «Repository access» elige «Only select repositories» y marca <b id="repo"></b>.</li>
+      <li>En «Permissions» añade «Contents» con «Read and write».</li>
+      <li>Pulsa «Generate token», copia la clave y pégala aquí.</li>
+    </ol>
+    <form id="form"><label for="key">Clave</label><input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"><button class="go">Conectar</button></form>
+    <p class="soft">Se guarda solo en este móvil. No se la pases a nadie.</p>
+  </section>
+  <section id="app" hidden>
+    <label id="drop"><input id="files" type="file" accept="image/*,video/*" multiple><strong>Añadir fotos o vídeos</strong><span id="work" role="status">Vídeos de hasta unos 2 minutos.</span></label>
+    <ol id="list"></ol>
+    <p id="empty" hidden>Todavía no hay nada en el álbum.</p>
+    <div class="row"><button id="print">Imprimir QR</button><button id="forget">Desconectar este móvil</button></div>
+  </section>
+</main>
+<div id="bar" hidden><span id="count"></span><button id="publish" class="go">Publicar</button></div>
+<div id="sheet"></div>
+<dialog id="zoom"><h2></h2><div class="big"></div><div class="row"><button id="share">Guardar o compartir</button><button id="close">Cerrar</button></div></dialog>
+<template id="card"><li>
+  <div class="shot"><img class="photo" alt="" loading="lazy"><span class="tag" hidden>Vídeo</span><button class="qr" aria-label="Ver QR en grande"></button></div>
+  <input class="t" maxlength="60" placeholder="Título" aria-label="Título"><textarea class="x" rows="2" maxlength="220" placeholder="Fecha o unas palabras" aria-label="Texto"></textarea>
+  <select aria-label="Efecto"><option value="pegada">Pegada sobre el QR</option><option value="flota">Flota sobre la página</option><option value="popup">Se levanta como un pop-up</option></select>
+  <div class="row"><label class="btn">Cambiar<input class="swap" type="file" accept="image/*,video/*"></label><button class="del">Borrar</button></div>
+</li></template>
+<script type="module" src="subir.js"></script></body></html>

@@ -1,0 +1,10 @@
+{
+  "title": "Nuestro álbum",
+  "dedication": "",
+  "hearts": false,
+  "photos": [],
+  "size": {
+    "qr": 6,
+    "photo": 12
+  }
+}

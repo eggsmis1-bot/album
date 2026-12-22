@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c3a30">
+<title>Álbum</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/192.png">
+<link rel="apple-touch-icon" href="iconos/apple.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" id="app-title" content="Álbum">
+<link rel="stylesheet" href="visor.css">
+</head>
+<body data-mode="cover">
+<video id="video" playsinline muted></video>
+<video id="clip" playsinline muted loop></video>
+<canvas id="stage"></canvas>
+
+<main id="cover">
+  <h1 id="title"></h1>
+  <p id="dedication"></p>
+  <div class="actions">
+    <button id="start" class="main">Abrir el álbum</button>
+    <button id="browse" class="plain">Ver sin el álbum</button>
+    <button id="install" class="plain" hidden>Instalar en el móvil</button>
+  </div>
+  <p id="ios" hidden>Abre esta página en Safari, pulsa el botón Compartir y elige «Añadir a pantalla de inicio».</p>
+  <p class="note">El móvil te pedirá permiso para usar la cámara.</p>
+</main>
+
+<div id="hint" role="status">Apunta a un código del álbum</div>
+<section id="caption" aria-live="polite"><h2></h2><p></p></section>
+<div id="gallery-nav">
+  <button id="prev" aria-label="Foto anterior">‹</button>
+  <button id="next" aria-label="Foto siguiente">›</button>
+</div>
+<button id="sound" hidden></button>
+<button id="toggle" class="small">Ver sin cámara</button>
+<p id="problem" role="alert" hidden></p>
+<script type="module" src="visor.js"></script>
+</body>
+</html>
