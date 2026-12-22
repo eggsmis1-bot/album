@@ -2,7 +2,18 @@
   "title": "Nuestro álbum",
   "dedication": "",
   "hearts": false,
-  "photos": [],
+  "photos": [
+    {
+      "id": "3zynx",
+      "file": "3zynx-mxyoc3dy.jpg",
+      "video": "",
+      "w": 1600,
+      "h": 1200,
+      "title": "Yo con el amor de mi vida",
+      "text": "",
+      "effect": "pegada"
+    }
+  ],
   "size": {
     "qr": 6,
     "photo": 12
